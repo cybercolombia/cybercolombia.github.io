@@ -40,7 +40,7 @@ Our community’s trajectory includes educational work in 2025, including suppor
 
 Subsequent activity includes Quantum Day 2026, participation in the Bogotá Chamber of Commerce’s TechDay, and continuing dialogue with researchers and technology organisations.
 
-CQA is listed as a **Supporting Partner of Quantum Latino 2026**, and its lead, Esteban Hernández, is included in the published keynote and panel programme. We also support Qiskit Fall Fest 2026 at Universidad Distrital. These October events are upcoming as of September 2026. [View activities and participation details]({{ '/quantum/quantum_activities/' | relative_url }}).
+In 2026, CQA supported Quantum Latino and participated in Qiskit Fall Fest activities in Bogotá, Medellín, and an event led by Universidad Católica de las Américas. The community also contributed to scientific exchange through CILAMCE and continues to explore research questions in logistics and financial optimisation. [View activities and participation details]({{ '/quantum/quantum_activities/' | relative_url }}).
 
 ## Three phases towards 2036
 
@@ -78,4 +78,4 @@ Share a scientific question, support a learning activity, contribute technical e
 
 [Meet the people involved]({{ '/quantum/quantum_members/' | relative_url }}) or contact [quantum@cybercolombia.org](mailto:quantum@cybercolombia.org).
 
-*Last reviewed: September 2026.*
+*Last reviewed: November 2026.*

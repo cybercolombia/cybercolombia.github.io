@@ -45,34 +45,42 @@ The purpose is to learn, compare approaches, and identify opportunities for coop
 
 An initiative developing an evidence-based computational co-researcher to propose and evaluate candidate approaches. The work remains in development; simulation results and validation on physical quantum hardware are distinct stages of investigation.
 
-### Quantum simulation and application studies
+### Quantum simulation and application studies · Ongoing
 
 Participants are exploring simulation, hybrid computational methods, and the formulation of problems in logistics and portfolio optimisation. Each study defines its scientific objectives, resource requirements, and appropriate classical comparisons.
+
+**Logistics optimisation.** CQA participates in the Bogotá Chamber of Commerce’s CCB EmerTech quantum vertical, exploring quantum algorithms for logistics problems.
+
+**U.S. Treasury hedging.** A research activity involving Universidad del Norte, Universidad del Rosario and AMD explores quantum optimisation for treasury portfolio hedging. Both application activities are ongoing; no performance results are claimed.
 
 ### Educational resources and evaluation guidance
 
 The shared collection includes a quantum computing foundations textbook in English and Spanish, research manuscripts, and an institutional report. Contributors continue to develop educational materials and guidance for evaluating computational methods. [Explore the resources and available editions]({{ '/quantum/resources/' | relative_url }}).
 
-### Exchange through CILAMCE
-
-The community reports support for the mini-symposium **Methods in Quantum Computation and Quantum Information Processing** within the XLVII Ibero-Latin American Congress on Computational Methods in Engineering, organised by Universidad del Rosario. Consult the [congress website](https://cilamce.com.br/) for the current programme and schedule.
-
-## Upcoming participation · October 2026
+## Scientific exchange and regional participation · 2026
 
 ### Quantum Latino · 21–23 October 2026
 
-CQA is listed by the organisers as a **Supporting Partner**. The published programme includes Esteban Hernández in a keynote on the research day and in the panel on quantum strategies in Colombia on the business day.
-
-The conference provides opportunities for scientific discussion, regional exchange, and connections among participating communities. The organisers list venues in Envigado and Medellín, with online participation also available.
+CQA was listed by the organisers as a **Supporting Partner**. The published programme included Esteban Hernández in a keynote on the research day and in a panel on quantum strategies in Colombia on the business day. Quantum Latino brought together researchers, educators, entrepreneurs, and industry participants for regional exchange.
 
 [Event information](https://www.quantum-latino.com/) · [Supporting partners](https://www.quantum-latino.com/meet-our-sponsors/) · [Programme](https://www.quantum-latino.com/program/)
 
-### Qiskit Fall Fest · 27–30 October 2026
+### CILAMCE · 28 October 2026
 
-CQA supports Qiskit Fall Fest 2026 at Universidad Distrital Francisco José de Caldas. The dates and support described here reflect information provided by the participating community. Further participation details will be shared as they become available.
+The CQA community supported the mini-symposium **Methods in Quantum Computation and Quantum Information Processing** at the XLVII Ibero-Latin American Congress on Computational Methods in Engineering. The mini-symposium was coordinated by Nicolás Avilán.
+
+[Mini-symposium listing](https://cilamce.com.br/mini-symposia/) · [Congress programme](https://cilamce.com.br/final-program/)
+
+### Qiskit Fall Fest · October–November 2026
+
+CQA reports participation in three Qiskit Fall Fest activities: Bogotá on 30 October, Medellín on 4 November, and an event led by Universidad Católica de las Américas on 18 November. The Bogotá activity formed part of CQA’s support for Qiskit Fall Fest at Universidad Distrital Francisco José de Caldas.
+
+### Quantum Together · Invitation to collaborate
+
+CQA has been invited to join Quantum Together, an initiative associated with UCEVA. The invitation offers an opportunity to explore future cooperation; activities and commitments are yet to be defined.
 
 ## Contribute or connect
 
 To share a research interest, contribute to an educational activity, or explore cooperation, contact [quantum@cybercolombia.org](mailto:quantum@cybercolombia.org).
 
-*Last reviewed: September 2026. Event programmes may change. Activity descriptions draw on organiser announcements, institutional records, and participant accounts.*
+*Last reviewed: November 2026. Activity descriptions draw on organiser announcements, institutional records, and CQA presentation materials.*
